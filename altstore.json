@@ -1,0 +1,28 @@
+{
+  "name": "Islamic Vision",
+  "identifier": "in.irtiqahub.islamicvision.source",
+  "website": "https://islam.irtiqahub.in",
+  "sourceURL": "https://raw.githubusercontent.com/irtiqahub/islamic-vision-downloads/main/altstore.json",
+  "apps": [
+    {
+      "name": "Islamic Vision",
+      "bundleIdentifier": "in.irtiqahub.islamicVision",
+      "developerName": "IrtiqaHub",
+      "subtitle": "Qur'an, prayer, hadith and more",
+      "localizedDescription": "Islamic Vision: Qur'an, prayer times, hadith, duas and learning.",
+      "iconURL": "https://islam.irtiqahub.in/app/icons/Icon-512.png",
+      "tintColor": "0F6B4F",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "buildVersion": "5005",
+          "date": "2026-12-09",
+          "localizedDescription": "Update",
+          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.1/islamic-vision-ios.ipa",
+          "size": 57340575,
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ]
+}
