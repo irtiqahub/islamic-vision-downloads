@@ -14,12 +14,12 @@
       "tintColor": "0F6B4F",
       "versions": [
         {
-          "version": "1.2.1",
-          "buildVersion": "5005",
-          "date": "2026-12-09",
-          "localizedDescription": "Update",
-          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.1/islamic-vision-ios.ipa",
-          "size": 57340575,
+          "version": "1.2.2",
+          "buildVersion": "6007",
+          "date": "2026-12-14",
+          "localizedDescription": "Qur'an recitation no longer restarts; Juz and Ruku recitation; fixes",
+          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.2/islamic-vision-ios.ipa",
+          "size": 57342286,
           "minOSVersion": "15.0"
         }
       ]
