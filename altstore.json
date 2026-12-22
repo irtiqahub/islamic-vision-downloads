@@ -14,12 +14,12 @@
       "tintColor": "0F6B4F",
       "versions": [
         {
-          "version": "1.2.2",
-          "buildVersion": "6007",
-          "date": "2026-12-14",
-          "localizedDescription": "Qur'an recitation no longer restarts; Juz and Ruku recitation; fixes",
-          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.2/islamic-vision-ios.ipa",
-          "size": 57342286,
+          "version": "1.2.3",
+          "buildVersion": "9008",
+          "date": "2026-12-22",
+          "localizedDescription": "Madrasah: courses, Hifz, live classes and Little Steps for children, with wudu and prayer lessons; the duas of each position in prayer; home-screen widgets for Android",
+          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.3/islamic-vision-ios.ipa",
+          "size": 58417867,
           "minOSVersion": "15.0"
         }
       ]
