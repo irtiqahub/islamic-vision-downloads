@@ -14,12 +14,12 @@
       "tintColor": "0F6B4F",
       "versions": [
         {
-          "version": "1.2.3",
-          "buildVersion": "9008",
-          "date": "2026-12-22",
-          "localizedDescription": "Madrasah: courses, Hifz, live classes and Little Steps for children, with wudu and prayer lessons; the duas of each position in prayer; home-screen widgets for Android",
-          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.3/islamic-vision-ios.ipa",
-          "size": 58417867,
+          "version": "1.2.4",
+          "buildVersion": "10010",
+          "date": "2026-12-24",
+          "localizedDescription": "Maktab: five levels, 24 courses. Learn Arabic through the Qur'an. Sunnah prayers, and the duas after each prayer with their hadith numbers. More detail in the Salah guide and Learn to pray. Live streams from Al-Aqsa. Sign in and continue your progress on any phone.",
+          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.4/islamic-vision-ios.ipa",
+          "size": 73538983,
           "minOSVersion": "15.0"
         }
       ]
