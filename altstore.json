@@ -14,12 +14,12 @@
       "tintColor": "0F6B4F",
       "versions": [
         {
-          "version": "1.2.6",
-          "buildVersion": "12013",
+          "version": "1.2.7",
+          "buildVersion": "12014",
           "date": "2026-12-27",
-          "localizedDescription": "Learn Arabic: My Salah and writing with your finger. Widgets on iPhone. The Qur'an opens faster and recitation flows without pauses.",
-          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.6/islamic-vision-ios.ipa",
-          "size": 76689810,
+          "localizedDescription": "Learn Arabic complete with all six stages. Janazah and New baby guides. Speak to the app. Halal market, food to collect, shopping and meals, pregnancy and baby, children's classes. Works with a TV remote.",
+          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.7/islamic-vision-ios.ipa",
+          "size": 77546906,
           "minOSVersion": "15.0"
         }
       ]
