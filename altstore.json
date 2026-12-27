@@ -14,12 +14,12 @@
       "tintColor": "0F6B4F",
       "versions": [
         {
-          "version": "1.2.5",
-          "buildVersion": "12012",
-          "date": "2026-12-24",
-          "localizedDescription": "Real photographs of Makkah, Madinah and Al-Aqsa for every time of day, with a button for each place",
-          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.5/islamic-vision-ios.ipa",
-          "size": 75515479,
+          "version": "1.2.6",
+          "buildVersion": "12013",
+          "date": "2026-12-27",
+          "localizedDescription": "Learn Arabic: My Salah and writing with your finger. Widgets on iPhone. The Qur'an opens faster and recitation flows without pauses.",
+          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.6/islamic-vision-ios.ipa",
+          "size": 76689810,
           "minOSVersion": "15.0"
         }
       ]
