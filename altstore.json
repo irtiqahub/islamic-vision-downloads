@@ -14,12 +14,12 @@
       "tintColor": "0F6B4F",
       "versions": [
         {
-          "version": "1.2.7",
-          "buildVersion": "12014",
-          "date": "2026-12-27",
-          "localizedDescription": "Learn Arabic complete with all six stages. Janazah and New baby guides. Speak to the app. Halal market, food to collect, shopping and meals, pregnancy and baby, children's classes. Works with a TV remote.",
-          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.7/islamic-vision-ios.ipa",
-          "size": 77546906,
+          "version": "1.2.8",
+          "buildVersion": "12015",
+          "date": "2026-12-28",
+          "localizedDescription": "Tasmi' now records and listens on every phone. New: Ruqyah, recitation and duas from the Qur'an and hadith. Adhkar and Tasbeeh has its own place, and After Prayer opens by itself.",
+          "downloadURL": "https://github.com/irtiqahub/islamic-vision-downloads/releases/download/v1.2.8/islamic-vision-ios.ipa",
+          "size": 77648765,
           "minOSVersion": "15.0"
         }
       ]
